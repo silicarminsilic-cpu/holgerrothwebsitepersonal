@@ -1036,7 +1036,7 @@ dialog#wcard{background:#0b0f17;border-color:var(--golds)}
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function mailTo(subj,txt){location.href="mailto:anfrage@holgerroth.li?subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent(txt)}
-const FS_URL="https://formsubmit.co/ajax/h.roth@wertenburg.li";
+const FS_URL="https://formsubmit.co/ajax/anfrage@holgerroth.li";
 function sendForm(subj,o){
   const d={_subject:subj,_template:"table",_captcha:"false",_honey:"",_replyto:o.email||"",einwilligung:"Ja, Weiterleitung an die Wertenburg GmbH"};
   Object.keys(o).forEach(k=>{if(o[k])d[k]=o[k]});
